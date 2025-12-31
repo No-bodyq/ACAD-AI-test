@@ -66,15 +66,12 @@ media/
 staticfiles/
 
 # Environment / secrets
-.env
-.env.*
 credentials.ini
 .secret
 *.pem
 *.key
 
 # Editor / IDE
-.vscode/
 .idea/
 *.sublime-workspace
 *.sublime-project
@@ -112,3 +109,8 @@ docs/_build/
 # Gitkraken/worktree etc
 /.gitkraken/
 *.orig
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
